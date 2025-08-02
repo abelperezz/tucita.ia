@@ -1,0 +1,18 @@
+{
+  "services": [
+    {
+      "name": "web",
+      "source": "./client",
+      "startCommand": "npm run dev",
+      "buildCommand": "npm install && npm run build",
+      "rootDirectory": "./client"
+    },
+    {
+      "name": "api",
+      "source": "./server",
+      "startCommand": "npm run start",
+      "buildCommand": "npm install",
+      "rootDirectory": "./server"
+    }
+  ]
+}
